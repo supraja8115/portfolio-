@@ -212,7 +212,7 @@ function Home() {
             </p>
             <div className="hero-ctas">
            <a
-  href="/Supraja_Resume.pdf"
+  href="/Supraja Resume.pdf"
   download="Supraja_Mathapati_Resume.pdf"
   className="btn-primary"
   aria-label="Download Supraja Mathapati's Resume"

@@ -200,7 +200,7 @@ function Home() {
           <div className="hero-content">
             <span className="eyebrow">
               <span className="pulse-dot" />
-              Full-Stack Engineer · AI-Enhanced Web Apps
+              Full-Stack Engineer · AI-Enhanced Web Apps kjjj
             </span>
             <h1 className="hero-title">
               Hi, I'm <span className="gradient-text">Supraja Mathapati</span>
